@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+pydantic
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+python-multipart
+pypdf
+whisper
+torch
+huggingface_hub
